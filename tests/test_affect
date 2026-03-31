@@ -1,0 +1,7 @@
+array a;
+a = [10, 20, 30];
+print a;
+
+int x;
+x = 10;
+print x;

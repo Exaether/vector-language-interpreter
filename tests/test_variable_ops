@@ -1,0 +1,13 @@
+array v = [3, 1, 4];
+
+int s;
+int p;
+array sorted;
+
+s = sum v;
+p = prod v;
+sorted = sort v;
+
+print s;
+print p;
+print sorted;
